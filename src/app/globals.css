@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-border: var(--border);
+  --color-disabled: var(--disabled);
+  --color-error: var(--error);
+  --color-text-secondary: var(--text-secondary);
+  --color-success: var(--success);
+  --color-badge-success: var(--badge-success);
+  --color-badge-error: var(--badge-error);
+  --color-badge-warning: var(--badge-warning);
+  --color-badge-info: var(--badge-info);
+  --color-card-blue: var(--card-blue);
+}
+
+:root {
+  --primary: #3d6cf5;
+  --border: #e1e3e5;
+  --text-secondary: #73777c;
+  --disabled: #e1e3e5;
+  --error: #dd0303;
+  --success: #19c30d;
+  --badge-success: #d4fed1;
+  --badge-error: #ffdddd;
+  --badge-warning: #ffe7d2;
+  --badge-info: #d4fed1;
+  --card-blue: #eef0fe;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .chat-list-scrollbar {
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: #c4c9d4 transparent;
+  }
+
+  .chat-list-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .chat-list-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .chat-list-scrollbar::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    background: #c4c9d4;
+  }
+}
